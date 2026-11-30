@@ -13,6 +13,7 @@ import { FloatingActions } from '@/components/common/FloatingActions';
 import { ScrollReveals } from '@/components/common/ScrollReveals';
 import { PageTransition } from '@/components/common/PageTransition';
 import { CustomCursor } from '@/components/common/CustomCursor';
+import { CustomScrollbar } from '@/components/ui/CustomScrollbar';
 
 export const metadata: Metadata = {
     title: {
@@ -43,6 +44,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                 <FloatingActions />
                 <ScrollReveals />
                 <CustomCursor />
+                <CustomScrollbar />
             </body>
         </html>
     );
