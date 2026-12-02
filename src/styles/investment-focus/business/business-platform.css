@@ -7,57 +7,28 @@
   color:#fff;
 }
 
-.sv-business-platform::before {
-  content:'';
-  position:absolute;
-  top:-280px;
-  right:-220px;
-  z-index:-3;
-  width:720px;
-  height:720px;
-  border-radius:50%;
-  background:
-    radial-gradient(
-      circle,
-      rgba(10,123,77,.22) 0%,
-      rgba(10,123,77,.08) 38%,
-      transparent 70%
-    );
-  pointer-events:none;
-}
-
-.sv-business-platform::after {
-  content:'';
-  position:absolute;
-  bottom:-300px;
-  left:-200px;
-  z-index:-3;
-  width:650px;
-  height:650px;
-  border-radius:50%;
-  background:
-    radial-gradient(
-      circle,
-      rgba(183,154,61,.12) 0%,
-      transparent 68%
-    );
-  pointer-events:none;
-}
-
-.sv-business-platform__glow {
+.sv-business-platform__background {
   position:absolute;
   inset:0;
-  z-index:-2;
-  background:
-    linear-gradient(
-      115deg,
-      rgba(255,255,255,.025) 0%,
-      transparent 30%
-    );
+  z-index:0;
+  pointer-events:none;
+}
+
+.sv-business-platform__background .magnet-lines {
+  opacity:.24;
+}
+
+.sv-business-platform__background::after {
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,rgba(6,21,16,.7),rgba(6,21,16,.15) 70%);
   pointer-events:none;
 }
 
 .sv-business-platform__inner {
+  position:relative;
+  z-index:1;
   display:grid;
   grid-template-columns:minmax(0,1.15fr) minmax(380px,.85fr);
   align-items:center;
@@ -75,7 +46,7 @@
   align-items:center;
   gap:12px;
   margin-bottom:24px;
-  color:#d2b65a;
+  color:rgb(186, 241, 156);
   font-size:.67rem;
   font-weight:600;
   line-height:1.13;
@@ -87,7 +58,7 @@
   content:'';
   width:36px;
   height:1px;
-  background:#d2b65a;
+  background:rgb(186, 241, 156);
 }
 
 .sv-business-platform h2 {
@@ -126,13 +97,13 @@
   max-width:750px;
   margin-top:32px;
   padding:21px 0 21px 22px;
-  border-left:2px solid #d2b65a;
+  border-left:2px solid rgb(186, 241, 156);
 }
 
 .sv-business-platform__investment>span {
   display:block;
   margin-bottom:9px;
-  color:#d2b65a;
+  color:rgb(186, 241, 156);
   font-size:.62rem;
   font-weight:600;
   letter-spacing:.15em;
@@ -221,7 +192,7 @@
 }
 
 .sv-business-platform__number {
-  color:#d2b65a;
+  color:rgb(186, 241, 156);
   font-size:.6rem;
   font-weight:800;
   letter-spacing:.1em;

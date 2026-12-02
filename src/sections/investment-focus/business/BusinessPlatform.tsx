@@ -5,6 +5,7 @@ import {
   Trophy,
 } from 'lucide-react';
 
+import MagnetLines from '@/components/ui/MagnetLines';
 import '@/styles/investment-focus/business/business-platform.css';
 
 const portfolioCompanies = [
@@ -40,10 +41,23 @@ const opportunities = [
 export function BusinessPlatform() {
   return (
     <section className="sv-business-platform">
-      <div
-        className="sv-business-platform__glow"
-        aria-hidden="true"
-      />
+      <div className="sv-business-platform__background" aria-hidden="true">
+        <MagnetLines
+          lineColor="#efefef"
+          spacing={25}
+          lineWidth={3}
+          lineHeight={20}
+          mode="orbit"
+          shape="line"
+          radius={200}
+          fade={0.35}
+          edgeFade={0.5}
+          tiltX={55}
+          tiltY={1}
+          desktopOnlyInteraction
+          idle
+        />
+      </div>
 
       <div className="container sv-business-platform__inner">
 
@@ -64,9 +78,8 @@ export function BusinessPlatform() {
               Sumathi Ventures&apos; business portfolio brings together
               sourcing, distribution, digital commerce and branded retail
               capabilities through
-              <strong> Sumathi Universal Trading</strong>,
-              <strong> THi</strong> and the Group&apos;s
-              <strong> Kookaburra Sri Lanka</strong> sports business.
+              Sumathi Universal Trading,
+              THi and the Group&apos;s Kookaburra Sri Lanka sports business.
             </p>
 
             <p>
@@ -84,7 +97,7 @@ export function BusinessPlatform() {
             <p>
               This established operating platform creates opportunities
               to expand distribution networks, introduce new international
-              brands, strengthen digital commerce, improve supply-chain
+              brands, strengthen digital commerce, improve supply chain
               efficiency and develop new consumer categories with
               long-term growth potential.
             </p>
@@ -102,14 +115,6 @@ export function BusinessPlatform() {
 
         <div className="sv-business-platform__portfolio">
 
-          <div className="sv-business-platform__portfolio-head">
-            <span>Portfolio Businesses</span>
-
-            <p>
-              A connected route from sourcing to market.
-            </p>
-          </div>
-
           <div className="sv-business-platform__companies">
             {portfolioCompanies.map((company) => {
               const Icon = company.icon;
@@ -120,9 +125,6 @@ export function BusinessPlatform() {
                   className="sv-business-platform__company"
                 >
                   <div className="sv-business-platform__company-top">
-                    <span className="sv-business-platform__number">
-                      {company.number}
-                    </span>
 
                     <div className="sv-business-platform__icon">
                       <Icon
