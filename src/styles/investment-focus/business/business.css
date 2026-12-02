@@ -1,4 +1,5 @@
 .sv-business-hero {
+  --business-hero-height:100svh;
   position:relative;
   width:100%;
   overflow:hidden;
@@ -8,7 +9,7 @@
 .sv-business-hero__viewport {
   position:relative;
   width:100%;
-  aspect-ratio:1672/941;
+  height:var(--business-hero-height);
   overflow:hidden;
   touch-action:pan-y;
   user-select:none;
@@ -80,15 +81,15 @@
   margin-bottom:14px;
   color:rgb(186,241,156);
   font-size:clamp(.63rem,.75vw,.78rem);
-  font-weight:800;
-  line-height:1;
-  letter-spacing:.18em;
+  font-weight:500;
+  line-height:1.13;
+  letter-spacing:-0.00005em;
   text-transform:uppercase;
 }
 
 .sv-business-hero__content>span::before {
   content:'';
-  width:34px;
+  width:25px;
   height:1px;
   background:rgb(186,241,156);
 }
@@ -97,10 +98,10 @@
   max-width:720px;
   margin:0;
   color:#fff;
-  font-size:clamp(2.9rem,4.8vw,6.8rem);
+  font-size:clamp(1.9rem,3.8vw,2.8rem);
   font-weight:500;
-  line-height:.98;
-  letter-spacing:-.045em;
+  line-height:1.13;
+  letter-spacing:-0.005em;
   text-wrap:balance;
 }
 
@@ -208,6 +209,12 @@
   }
 }
 
+@media(min-width:1025px) {
+  .sv-business-hero {
+    --business-hero-height:70svh;
+  }
+}
+
 @media(max-width:980px) {
   .sv-business-hero__content {
     bottom:70px;
@@ -240,8 +247,8 @@
 }
 
 @media(max-width:700px) {
-  .sv-business-hero__viewport {
-    aspect-ratio:1672/941;
+  .sv-business-hero {
+    --business-hero-height:85svh;
   }
 
   .sv-business-hero__overlay {
