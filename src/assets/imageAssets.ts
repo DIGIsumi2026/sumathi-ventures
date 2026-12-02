@@ -86,7 +86,12 @@ export const imageAssets = {
             sumathiPrinters:'/images/investment-focus/printing/sumathi-printers-section.png',
             napco:'/images/investment-focus/printing/napco-section.png',
             printingCta:'/images/investment-focus/printing/printing-investment-cta.png',
-        }
+        }, 
+        business:{
+            thi: '/images/investment-focus/business/thi.png',
+            kookaburra: '/images/investment-focus/business/kookaburra.png',
+            trading: '/images/investment-focus/business/trading.png',
+        },
     },
 
 } as const;

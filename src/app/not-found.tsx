@@ -15,7 +15,6 @@ export default function NotFound() {
           The page you are looking for may have been moved, removed or is currently
           unavailable. Explore our investment focus or return to the homepage
         </p>
-
         <div className="sv-not-found__actions">
           <Link className="sv-not-found__primary" href="/">
             <ArrowLeft size={18} aria-hidden="true" />
