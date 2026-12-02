@@ -175,30 +175,8 @@
   transform:scaleX(1.05);
 }
 
-.sv-business-hero__counter {
-  position:absolute;
-  top:clamp(88px,8vw,130px);
-  right:clamp(25px,4vw,70px);
-  z-index:5;
-  display:flex;
-  align-items:center;
-  gap:9px;
-  color:#fff;
-  font-size:.65rem;
-  font-weight:700;
-  letter-spacing:.08em;
-}
 
-.sv-business-hero__counter>span:last-child {
-  color:rgba(255,255,255,.45);
-}
 
-.sv-business-hero__counter i {
-  width:25px;
-  height:1px;
-  display:block;
-  background:rgba(255,255,255,.35);
-}
 
 @media(hover:hover) {
   .sv-business-hero__controls button:hover {
@@ -240,10 +218,6 @@
     bottom:28px;
   }
 
-  .sv-business-hero__counter {
-    top:85px;
-    right:25px;
-  }
 }
 
 @media(max-width:700px) {
@@ -298,11 +272,6 @@
     width:27px;
   }
 
-  .sv-business-hero__counter {
-    top:76px;
-    right:17px;
-    font-size:.57rem;
-  }
 }
 
 @media(max-width:480px) {

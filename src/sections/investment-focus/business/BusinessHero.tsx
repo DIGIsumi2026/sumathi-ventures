@@ -18,6 +18,11 @@ import '@/styles/investment-focus/business/business.css';
 
 const slides = [
   {
+    company:'Kookaburra Sri Lanka',
+    title:'Performance Sports & Retail',
+    image:imageAssets.investmentFocus.business.kookaburra,
+  },
+  {
     company:'THi',
     title:'Technology & Lifestyle Retail',
     image:imageAssets.investmentFocus.business.thi,
@@ -27,14 +32,10 @@ const slides = [
     title:'Trading & Distribution',
     image:imageAssets.investmentFocus.business.trading,
   },
-  {
-    company:'Kookaburra Sri Lanka',
-    title:'Performance Sports & Retail',
-    image:imageAssets.investmentFocus.business.kookaburra,
-  },
+
 ] as const;
 
-const AUTOPLAY_DELAY = 5000;
+const AUTOPLAY_DELAY = 4000;
 const SWIPE_THRESHOLD = 55;
 
 export function BusinessHero() {
@@ -224,17 +225,6 @@ export function BusinessHero() {
           ))}
         </div>
 
-        <div className="sv-business-hero__counter">
-          <span>
-            {String(activeIndex + 1).padStart(2,'0')}
-          </span>
-
-          <i />
-
-          <span>
-            {String(slides.length).padStart(2,'0')}
-          </span>
-        </div>
       </div>
     </section>
   );
