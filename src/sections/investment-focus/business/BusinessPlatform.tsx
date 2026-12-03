@@ -1,8 +1,5 @@
 import {
   ArrowUpRight,
-  Boxes,
-  MonitorSmartphone,
-  Trophy,
 } from 'lucide-react';
 
 import MagnetLines from '@/components/ui/MagnetLines';
@@ -12,20 +9,20 @@ const portfolioCompanies = [
   {
     number:'01',
     name:'Sumathi Universal Trading',
+    href:undefined,
     description:'Strategic sourcing, procurement and distribution',
-    icon:Boxes,
   },
   {
     number:'02',
     name:'THi',
+    href:'https://thi.lk/',
     description:'Technology, lifestyle retail and digital commerce',
-    icon:MonitorSmartphone,
   },
   {
     number:'03',
     name:'Kookaburra Sri Lanka',
+    href:'https://kookaburrasport.com.lk/',
     description:'Premium sports distribution and branded retail',
-    icon:Trophy,
   },
 ] as const;
 
@@ -117,22 +114,16 @@ export function BusinessPlatform() {
 
           <div className="sv-business-platform__companies">
             {portfolioCompanies.map((company) => {
-              const Icon = company.icon;
+              const CompanyTag = company.href ? 'a' : 'div';
 
               return (
-                <div
+                <CompanyTag
                   key={company.number}
+                  href={company.href}
+                  target={company.href ? '_blank' : undefined}
+                  rel={company.href ? 'noopener noreferrer' : undefined}
                   className="sv-business-platform__company"
                 >
-                  <div className="sv-business-platform__company-top">
-
-                    <div className="sv-business-platform__icon">
-                      <Icon
-                        size={19}
-                        strokeWidth={1.6}
-                      />
-                    </div>
-                  </div>
 
                   <h3>
                     {company.name}
@@ -142,12 +133,15 @@ export function BusinessPlatform() {
                     {company.description}
                   </p>
 
-                  <ArrowUpRight
-                    className="sv-business-platform__arrow"
-                    size={18}
-                    strokeWidth={1.7}
-                  />
-                </div>
+                  {company.href && (
+                    <ArrowUpRight
+                      className="sv-business-platform__arrow"
+                      size={18}
+                      strokeWidth={1.7}
+                      aria-hidden="true"
+                    />
+                  )}
+                </CompanyTag>
               );
             })}
           </div>
