@@ -9,18 +9,21 @@ const portfolioCompanies = [
   {
     number:'01',
     name:'Sumathi Universal Trading',
+    logo:'/images/investment-focus/business/brands/brand-trading.webp',
     href:undefined,
     description:'Strategic sourcing, procurement and distribution',
   },
   {
     number:'02',
     name:'THi',
+    logo:'/images/investment-focus/business/brands/brand-thi.webp',
     href:'https://thi.lk/',
     description:'Technology, lifestyle retail and digital commerce',
   },
   {
     number:'03',
     name:'Kookaburra Sri Lanka',
+    logo:'/images/investment-focus/business/brands/brand-kookaburra.webp',
     href:'https://kookaburrasport.com.lk/',
     description:'Premium sports distribution and branded retail',
   },
@@ -125,13 +128,21 @@ export function BusinessPlatform() {
                   className="sv-business-platform__company"
                 >
 
-                  <h3>
-                    {company.name}
-                  </h3>
+                  <span className="sv-business-platform__brand">
+                    <img
+                      src={company.logo}
+                      alt=""
+                      width={88}
+                      height={88}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </span>
 
-                  <p>
-                    {company.description}
-                  </p>
+                  <div className="sv-business-platform__company-details">
+                    <h3>{company.name}</h3>
+                    <p>{company.description}</p>
+                  </div>
 
                   {company.href && (
                     <ArrowUpRight

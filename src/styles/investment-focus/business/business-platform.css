@@ -179,7 +179,10 @@
 }
 
 .sv-business-platform__company {
-  display:block;
+  display:grid;
+  grid-template-columns:88px minmax(0,1fr);
+  align-items:center;
+  gap:16px;
   text-decoration:none;
   position:relative;
   padding:24px 0;
@@ -313,4 +316,40 @@
   outline:2px solid rgb(186,241,156);
   outline-offset:5px;
   border-radius:4px;
+}
+.sv-business-platform__brand {
+  width:88px;
+  height:88px;
+  display:grid;
+  place-items:center;
+  padding:8px;
+  overflow:hidden;
+  border-radius:14px;
+  background:#fff;
+}
+
+.sv-business-platform__brand img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+.sv-business-platform__company-details {
+  min-width:0;
+  padding-right:18px;
+}
+
+@media(max-width:700px) {
+  .sv-business-platform__company {
+    grid-template-columns:76px minmax(0,1fr);
+    gap:12px;
+  }
+
+  .sv-business-platform__brand {
+    width:76px;
+    height:76px;
+    padding:6px;
+    border-radius:12px;
+  }
 }
