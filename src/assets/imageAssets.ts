@@ -91,6 +91,7 @@ export const imageAssets = {
             thi: '/images/investment-focus/business/thi.png',
             kookaburra: '/images/investment-focus/business/kookaburra.png',
             trading: '/images/investment-focus/business/trading.png',
+            businessCta: '/images/investment-focus/business/business-cta.png',
         },
     },
 

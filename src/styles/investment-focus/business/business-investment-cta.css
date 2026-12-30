@@ -1,0 +1,9 @@
+.sv-business-investment-cta .sv-investment-contact__arrow {
+  flex-shrink:0;
+}
+
+@media (min-width:761px) {
+  .sv-business-investment-cta .sv-investment-contact__media img {
+    object-position:right center;
+  }
+}
