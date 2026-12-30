@@ -97,6 +97,7 @@ export const imageAssets = {
 
             //section images
             sutSection: '/images/investment-focus/business/sut-section.png',
+            thiSection: '/images/investment-focus/business/thi-section.png',
             businessCta: '/images/investment-focus/business/business-cta.png',
         },
     },
