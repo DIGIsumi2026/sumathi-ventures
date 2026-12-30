@@ -1,5 +1,15 @@
+.sv-business-investment-cta {
+  border-radius:28px 28px 0 0;
+}
+
 .sv-business-investment-cta .sv-investment-contact__arrow {
   flex-shrink:0;
+}
+
+@media (max-width:560px) {
+  .sv-business-investment-cta {
+    border-radius:22px 22px 0 0;
+  }
 }
 
 @media (min-width:761px) {
