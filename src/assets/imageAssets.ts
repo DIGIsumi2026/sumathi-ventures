@@ -103,6 +103,9 @@ export const imageAssets = {
             businessCta: '/images/investment-focus/business/business-cta.png',
         },
         technology:{
+            //logos
+            rabbit: '/images/investment-focus/technology/brands/logo.webp',
+            
             hero: '/images/investment-focus/technology/technology-hero.png',
         },
     },
