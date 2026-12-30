@@ -102,6 +102,9 @@ export const imageAssets = {
 
             businessCta: '/images/investment-focus/business/business-cta.png',
         },
+        technology:{
+            hero: '/images/investment-focus/technology/technology-hero.png',
+        },
     },
 
 } as const;
