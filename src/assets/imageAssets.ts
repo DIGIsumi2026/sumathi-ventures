@@ -83,14 +83,20 @@ export const imageAssets = {
 
         printing:{
             hero: '/images/investment-focus/printing/printing-hero.png',
+
+            //section images
             sumathiPrinters:'/images/investment-focus/printing/sumathi-printers-section.png',
             napco:'/images/investment-focus/printing/napco-section.png',
             printingCta:'/images/investment-focus/printing/printing-investment-cta.png',
         }, 
         business:{
+            //logos
             thi: '/images/investment-focus/business/thi.png',
             kookaburra: '/images/investment-focus/business/kookaburra.png',
             trading: '/images/investment-focus/business/trading.png',
+
+            //section images
+            sutSection: '/images/investment-focus/business/sut-section.png',
             businessCta: '/images/investment-focus/business/business-cta.png',
         },
     },
