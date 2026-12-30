@@ -98,6 +98,8 @@ export const imageAssets = {
             //section images
             sutSection: '/images/investment-focus/business/sut-section.png',
             thiSection: '/images/investment-focus/business/thi-section.png',
+            kookburraSection: '/images/investment-focus/business/kookaburra-section.jpeg',
+
             businessCta: '/images/investment-focus/business/business-cta.png',
         },
     },
