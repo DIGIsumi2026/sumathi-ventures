@@ -115,7 +115,10 @@ export const imageAssets = {
             hero: '/images/investment-focus/engineering/engineering-hero.png',
             //logo
             octagon:'/images/investment-focus/engineering/brands/logo.webp',
-        }
+
+            octagonSection: '/images/investment-focus/engineering/octagon-section.png',
+            engineeringCta: '/images/investment-focus/engineering/engineering-cta.png',
+        },
     },
 
 } as const;

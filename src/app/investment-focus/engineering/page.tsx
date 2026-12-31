@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 import { EngineeringHero } from '@/sections/investment-focus/engineering/EngineeringHero';
 import { EngineeringPlatform } from '@/sections/investment-focus/engineering/EngineeringPlatform';
-
+import { OctagonSection } from '@/sections/investment-focus/engineering/OctagonSection';
 
 
 
@@ -16,6 +16,7 @@ export default function EngineeringPage() {
     <main>
       <EngineeringHero />
       <EngineeringPlatform/>
+      <OctagonSection/>
     </main>
   );
 }

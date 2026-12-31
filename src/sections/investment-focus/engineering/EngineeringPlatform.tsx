@@ -144,17 +144,11 @@ export function EngineeringPlatform() {
 
           <div className="sv-egineering-platform__flow">
             <span>DESIGN</span>
-
             <i />
-
             <span>ENGINEER</span>
-
             <i />
-
             <span>DELIVER</span>
-
             <i />
-
             <span>GROW</span>
           </div>
 
