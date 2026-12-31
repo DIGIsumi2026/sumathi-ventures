@@ -1,3 +1,13 @@
+.sv-engineering-investment-cta {
+  border-radius:28px 28px 0 0;
+}
+
+@media (max-width:560px) {
+  .sv-engineering-investment-cta {
+    border-radius:22px 22px 0 0;
+  }
+}
+
 .sv-engineering-hero {
   --business-hero-height:100svh;
   position:relative;
