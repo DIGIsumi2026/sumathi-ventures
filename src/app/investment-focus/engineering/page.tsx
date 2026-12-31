@@ -1,6 +1,10 @@
 import type { Metadata } from 'next';
 
 import { EngineeringHero } from '@/sections/investment-focus/engineering/EngineeringHero';
+import { EngineeringPlatform } from '@/sections/investment-focus/engineering/EngineeringPlatform';
+
+
+
 
 export const metadata: Metadata = {
   title:'Engineering | Sumathi Ventures',
@@ -11,6 +15,7 @@ export default function EngineeringPage() {
   return (
     <main>
       <EngineeringHero />
+      <EngineeringPlatform/>
     </main>
   );
 }
