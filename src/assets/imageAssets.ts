@@ -108,6 +108,8 @@ export const imageAssets = {
             
             hero: '/images/investment-focus/technology/technology-hero.png',
             RabbitSection: '/images/investment-focus/technology/rabbit-section.png',
+
+            technologyCta: '/images/investment-focus/technology/technology-cta.png'
         },
     },
 
