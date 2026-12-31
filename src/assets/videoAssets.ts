@@ -12,7 +12,10 @@ export const videoAssets = {
         printing: {
           napcoSustainability:'/videos/investment-focus/printing/napco-intro.webm',
         },
-  },
 
+        technology: {
+          rabbitTechnology:'/videos/investment-focus/technology/rabbit-technology.mp4',
+        },
+  },
 
 } as const;

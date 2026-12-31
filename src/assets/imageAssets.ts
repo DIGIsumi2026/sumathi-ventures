@@ -107,7 +107,7 @@ export const imageAssets = {
             rabbit: '/images/investment-focus/technology/brands/logo.webp',
             
             hero: '/images/investment-focus/technology/technology-hero.png',
-            RabbitSection: '/images/investment-focus/technology/rabbit-section.png'
+            RabbitSection: '/images/investment-focus/technology/rabbit-section.png',
         },
     },
 
