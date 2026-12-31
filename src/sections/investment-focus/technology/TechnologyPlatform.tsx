@@ -5,7 +5,7 @@ import {
 import { imageAssets } from '@/assets/imageAssets';
 
 import MagnetLines from '@/components/ui/MagnetLines';
-import '@/styles/investment-focus/technology/technology-platform.css';
+import '@/styles/investment-focus/business/business-platform.css';
 
 const portfolioCompanies = [
   {
