@@ -236,27 +236,6 @@ export function Navbar() {
             <div className="sv-navbar__investment-menu">
               <div className="sv-navbar__investment-menu-inner">
 
-                <div className="sv-navbar__investment-intro">
-                  <span>
-                    INVESTMENT FOCUS
-                  </span>
-
-                  <h3>
-                    Where We
-                    <br />
-                    Invest.
-                  </h3>
-
-                  <Link href="/investment-focus">
-                    View Overview
-
-                    <ArrowUpRight
-                      size={16}
-                      strokeWidth={1.8}
-                    />
-                  </Link>
-                </div>
-
                 <div className="sv-navbar__investment-links">
                   {investmentLinks.map((item) => {
                     const active =
@@ -299,7 +278,7 @@ export function Navbar() {
             </div>
           </div>
 
-          {/* INSIGHTS */}
+          {/* INSIGHTS  ==== add later
           <Link
             href="/insights"
             className={
@@ -315,6 +294,8 @@ export function Navbar() {
               aria-hidden="true"
             />
           </Link>
+
+*/}
 
           {/* CONTACT */}
           <Link
