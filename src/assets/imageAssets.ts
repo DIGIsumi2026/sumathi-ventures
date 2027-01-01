@@ -119,6 +119,9 @@ export const imageAssets = {
             octagonSection: '/images/investment-focus/engineering/octagon-section.png',
             engineeringCta: '/images/investment-focus/engineering/engineering-cta.png',
         },
+        entertainment:{
+            hero: '/images/investment-focus/entertainment/ent-hero.png',
+        }, 
     },
 
 } as const;
