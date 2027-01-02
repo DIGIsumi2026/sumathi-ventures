@@ -20,7 +20,7 @@ export function KookaburraSection() {
           <div className="sv-sp-section__image-wrap">
             <img
               src={imageAssets.investmentFocus.business.kookburraSection}
-              alt="Sumathi Printers commercial printing facility"
+              alt="Kookaburra Sri Lanka"
               className="sv-sp-section__image"
               draggable={false}
             />
