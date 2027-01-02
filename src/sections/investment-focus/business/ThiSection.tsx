@@ -77,7 +77,7 @@ export function ThiSection() {
           <div className="sv-napco-section__image-wrap">
             <img
               src={imageAssets.investmentFocus.business.thiSection}
-              alt="NAPCO specialised print production facility"
+              alt="THi - Tech Without Limits"
               className="sv-napco-section__image"
               draggable={false}
             />

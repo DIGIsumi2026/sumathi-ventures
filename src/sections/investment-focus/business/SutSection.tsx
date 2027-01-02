@@ -19,7 +19,7 @@ export function Sutsection() {
           <div className="sv-sp-section__image-wrap">
             <img
               src={imageAssets.investmentFocus.business.sutSection}
-              alt="Sumathi Printers commercial printing facility"
+              alt="Sumathi Universal Trading"
               className="sv-sp-section__image"
               draggable={false}
             />
